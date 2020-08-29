@@ -5,9 +5,11 @@ The user can select to convert any distance measured in miles, metres or feet to
 2. The user can convert a distance in one unit into another unit
 ## Design
 ![From Unit to Unit](https://github.com/BNU-Comp20/CO453_ConsoleApps_Answer/blob/master/CO453-ConsoleAppAnswer/Images/FromUnitToUnit.jpg)
+
 ## Screen Shots
 ![Task 21](https://github.com/BNU-CO453/ConsoleHelpers/blob/master/ConsoleHelpers/Images/MilesToFeet2.jpg)
-## Testing
+
+## Testing Valid Data
 | Test  | Data   | Expected   | Actual  |  Comments |
 |---|:-:|:-:|:-:|---|
 | Miles to Feet  | fromUnit = 3, fromValue = 1.0, toUnit = 1  | toValue = 5280  |  toValue = 5280 |   |
@@ -22,6 +24,14 @@ The user can select to convert any distance measured in miles, metres or feet to
 | Metres to Miles | fromUnit = 2, fromValue = 3218.68, toUnit = 3  | toValue = 2.0  |   |   |
 | Metres to Feet  | fromUnit = 2, fromValue = 1.0, toUnit = 1  | toValue = 3.28084  |   |  |
 | Metres to Feet | fromUnit = 2, fromValue = 2.0, toUnit = 1  | toValue = 6.56168  |   |   |
+
+## Testing Invalid Data
+| Test  | Data   | Expected   | Actual  |  Comments |
+|---|:-:|:-:|:-:|---|
+| Select Unit Invalid value  | fromUnit = 55| Error Message  |   |   |
+| Select Unit Invalid number  | fromUnit = "Miles"| Error Message  |   |   |
+| Invalid Distance  | fromValue = "1.0Km" | Error Message  |   |  |
+
 ## Evaluation
 
 A short summary of the limitations of the application, and suggestions for future enhancements or improvements
