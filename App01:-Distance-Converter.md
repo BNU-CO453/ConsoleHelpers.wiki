@@ -14,9 +14,14 @@ The user can select to convert any distance measured in miles, metres or feet to
 | Miles to Feet  | fromUnit = 3, fromValue = 2.0, toUnit = 1  | toValue = 10560  | toValue = 10560  |   |
 | Miles to Metres  | fromUnit = 3, fromValue = 1.0, toUnit = 2  | toValue = 1609.34  |   |  |
 | Miles to Metres  | fromUnit = 3, fromValue = 2.0, toUnit = 2  | toValue = 3218.68  |   |   |
-| Feet to Miles  | fromUnit = 3, fromValue = 1.0, toUnit = 2  | toValue = 1609.34  |   |  |
-| Feet to Miles  | fromUnit = 3, fromValue = 2.0, toUnit = 2  | toValue = 3218.68  |   |   |
-| Feet to Metres  | fromUnit = 3, fromValue = 1.0, toUnit = 2  | toValue = 1609.34  |   |  |
-| Feet to Metres | fromUnit = 3, fromValue = 2.0, toUnit = 2  | toValue = 3218.68  |   |   |
+| Feet to Miles  | fromUnit = 1, fromValue = 5280, toUnit = 3  | toValue = 1.0  |   |  |
+| Feet to Miles  | fromUnit = 1, fromValue = 10560, toUnit = 3  | toValue = 2.0  |   |   |
+| Feet to Metres  | fromUnit = 1, fromValue = 3.28084, toUnit = 2  | toValue = 1.0  |   |  |
+| Feet to Metres | fromUnit = 1, fromValue = 6.56168, toUnit = 2  | toValue = 2.0  |   |   |
+| Metres to Miles  | fromUnit = 2, fromValue = 1609.34, toUnit = 3  | toValue = 1.0  |   |  |
+| Metres to Miles | fromUnit = 2, fromValue = 3218.68, toUnit = 3  | toValue = 2.0  |   |   |
+| Metres to Feet  | fromUnit = 2, fromValue = 1.0, toUnit = 1  | toValue = 3.28084  |   |  |
+| Metres to Feet | fromUnit = 2, fromValue = 2.0, toUnit = 1  | toValue = 6.56168  |   |   |
 ## Evaluation
+
 A short summary of the limitations of the application, and suggestions for future enhancements or improvements
