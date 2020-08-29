@@ -12,8 +12,8 @@ The user can select to convert any distance measured in miles, metres or feet to
 ## Testing Valid Data
 | Test  | Data   | Expected   | Actual  |  Comments |
 |---|:-:|:-:|:-:|---|
-| Miles to Feet  | fromUnit = 3, fromValue = 1.0, toUnit = 1  | toValue = 5280  |  toValue = 5280 |   |
-| Miles to Feet  | fromUnit = 3, fromValue = 2.0, toUnit = 1  | toValue = 10560  | toValue = 10560  |   |
+| Miles to Feet  | fromUnit = 3, fromValue = 1.0, toUnit = 1  | toValue = 5280  |  toValue = 5280 |  ok |
+| Miles to Feet  | fromUnit = 3, fromValue = 2.0, toUnit = 1  | toValue = 10560  | toValue = 10560  |  ok |
 | Miles to Metres  | fromUnit = 3, fromValue = 1.0, toUnit = 2  | toValue = 1609.34  |   |  |
 | Miles to Metres  | fromUnit = 3, fromValue = 2.0, toUnit = 2  | toValue = 3218.68  |   |   |
 | Feet to Miles  | fromUnit = 1, fromValue = 5280, toUnit = 3  | toValue = 1.0  |   |  |
