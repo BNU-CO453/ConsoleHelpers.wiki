@@ -34,4 +34,4 @@ The user can select to convert any distance measured in miles, metres or feet to
 
 ## Evaluation
 
-A short summary of the limitations of the application, and suggestions for future enhancements or improvements
+A short summary of the limitations of the application, and suggestions for future enhancements or improvements (a few sentences)
