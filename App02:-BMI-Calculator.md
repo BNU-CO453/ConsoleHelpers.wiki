@@ -4,12 +4,12 @@ The user can enter their weight and height and the application will display the 
 1. The user can select to enter imperial or metric units
 2. The user can enter their wight and height and the application will calculate their BMI
 3. The application will display a message of how healthy they are
-4. The application will display a message about BAME 
+4. The application will display a BAME health message
 ## Design
-![From Unit to Unit](https://github.com/BNU-Comp20/CO453_ConsoleApps_Answer/blob/master/CO453-ConsoleAppAnswer/Images/FromUnitToUnit.jpg)
+![Calculate BMI]()
 
 ## Screen Shots
-![Task 21](https://github.com/BNU-CO453/ConsoleHelpers/blob/master/ConsoleHelpers/Images/MilesToFeet2.jpg)
+![Underweight]()
 
 ## Testing Valid Data
 | Test  | Data   | Expected   | Actual  |  Comments |
@@ -20,10 +20,10 @@ The user can enter their weight and height and the application will display the 
 ## Testing Invalid Data
 | Test  | Data   | Expected   | Actual  |  Comments |
 |---|:-:|:-:|:-:|---|
-| Select Unit Invalid value  | fromUnit = 55| Error Message  |   |   |
-| Select Unit Invalid number  | fromUnit = "Miles"| Error Message  |   |   |
-| Invalid weight  | weight = ".0Km" | Error Message  |   |  |
-
+| Select Unit Invalid value  | Unit = 55| Error Message  |   |   |
+| Select Unit Invalid number  | Unit = "Kilograms"| Error Message  |   |   |
+| Invalid weight (kg)  | weight = 500 | Error Message  |   |  |
+| Invalid height (metres)  | height = 500 | Error Message  |   |  |
 ## Evaluation
 ### Limitations
 1. Limitation 1
