@@ -6,7 +6,7 @@ The user can select to convert any distance measured in miles, metres or feet to
 ## Design
 ![From Unit to Unit](https://github.com/BNU-Comp20/CO453_ConsoleApps_Answer/blob/master/CO453-ConsoleAppAnswer/Images/FromUnitToUnit.jpg)
 ## Screen Shots
-![Task 21](https://github.com/BNU-Comp20/CO453_ConsoleApps_Answer/blob/master/CO453-ConsoleAppAnswer/Images/MilesToFeet2.jpg)
+![Task 21](https://github.com/BNU-CO453/ConsoleHelpers/blob/master/ConsoleHelpers/Images/MilesToFeet2.jpg)
 ## Testing
 | Test  | Data   | Expected   | Actual  |  Comments |
 |---|:-:|:-:|:-:|---|
@@ -14,5 +14,9 @@ The user can select to convert any distance measured in miles, metres or feet to
 | Miles to Feet  | fromUnit = 3, fromValue = 2.0, toUnit = 1  | toValue = 10560  | toValue = 10560  |   |
 | Miles to Metres  | fromUnit = 3, fromValue = 1.0, toUnit = 2  | toValue = 1609.34  |   |  |
 | Miles to Metres  | fromUnit = 3, fromValue = 2.0, toUnit = 2  | toValue = 3218.68  |   |   |
+| Feet to Miles  | fromUnit = 3, fromValue = 1.0, toUnit = 2  | toValue = 1609.34  |   |  |
+| Feet to Miles  | fromUnit = 3, fromValue = 2.0, toUnit = 2  | toValue = 3218.68  |   |   |
+| Feet to Metres  | fromUnit = 3, fromValue = 1.0, toUnit = 2  | toValue = 1609.34  |   |  |
+| Feet to Metres | fromUnit = 3, fromValue = 2.0, toUnit = 2  | toValue = 3218.68  |   |   |
 ## Evaluation
 A short summary of the limitations of the application, and suggestions for future enhancements or improvements
