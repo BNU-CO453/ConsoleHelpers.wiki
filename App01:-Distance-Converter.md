@@ -34,12 +34,12 @@ The user can select to convert any distance measured in miles, metres or feet to
 
 ## Evaluation
 
-A short summary of the limitations of the application, and suggestions for future enhancements or improvements.  Include the applications features and the code design, implementation and testing but no more than the 3 most important limitations and no more than 3 enhancements.
+A short summary of the limitations of the application, and suggestions for future enhancements or improvements.  Include the applications features and the code design, implementation and testing but no more than the 3 most important limitations and no more than 3 enhancements.  See the example below.
 ### Limitations
-1. Limitation 1
-2. Limitation 2
-3. Limitation 3
+1. The application only does one conversion
+2. Only 3 units can be selected
+3. The output sometimes shows too many decimal places
 ### Enhancements
-1. Enhancement 1
-2. Enhancement 2
-3. Enhancement 3
+1. The application should repeatedly offer the user another conversion
+2. The application could also offer kilometres
+3. The output to be rounded to 2 decimal places
