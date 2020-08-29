@@ -6,16 +6,16 @@ The user can enter their weight and height and the application will display the 
 3. The application will display a message of how healthy they are
 4. The application will display a BAME health message
 ## Design
-![Calculate BMI]()
+![Application Design]()
 
 ## Screen Shots
-![Underweight]()
+![Application Screenshot]()
 
 ## Testing Valid Data
 | Test  | Data   | Expected   | Actual  |  Comments |
 |---|:-:|:-:|:-:|---|
-| Highest underweight  | weight = 3, height = 1.0 | BMI = 5280, category = underweight  |   |   |
-| Lowest normal  | weight = 3, height = 1.0 | BMI = 5280, category = normal  |   |   |
+| Highest underweight  | weight = 45.5, height = 1.60 | BMI = 17.0, category = underweight  |   |   |
+| Lowest normal  | weight = 45.5, height = 1.549 | BMI = 18.0, category = normal  |   |   |
 
 ## Testing Invalid Data
 | Test  | Data   | Expected   | Actual  |  Comments |
