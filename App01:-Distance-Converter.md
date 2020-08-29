@@ -34,4 +34,12 @@ The user can select to convert any distance measured in miles, metres or feet to
 
 ## Evaluation
 
-A short summary of the limitations of the application, and suggestions for future enhancements or improvements (a few sentences)
+A short summary of the limitations of the application, and suggestions for future enhancements or improvements.  Include the applications features and the code design, implementation and testing but no more than the 3 most important limitations and no more than 3 enhancements.
+### Limitations
+1.0 Limitation 1
+2.0 Limitation 2
+3.0 Limitation 3
+### Enhancements
+1.0 Enhancement 1
+2.0 Enhancement 2
+3.0 Enhancement 3
